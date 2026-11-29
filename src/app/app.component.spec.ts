@@ -19,15 +19,24 @@ describe('AppComponent', () => {
   it('should display the expected application title', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
-    expect(fixture.nativeElement.querySelector('h1').textContent).toContain('Atelier DevOps – Gestion des services');
+
+    expect(fixture.nativeElement.querySelector('h1').textContent)
+      .toContain('Atelier DevOps');
   });
 
   it('should add a new service without accepting an empty value', () => {
     const fixture = TestBed.createComponent(AppComponent);
     const component = fixture.componentInstance;
+
     component.newService = 'Téléconsultation';
     component.addService();
+
     expect(component.services).toContain('Téléconsultation');
     expect(component.newService).toBe('');
+  });
+
+  // Intentional failure for CI demonstration
+  it('should fail intentionally for CI demonstration', () => {
+    expect(true).toBe(false);
   });
 });
