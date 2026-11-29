@@ -8,9 +8,9 @@
   <section class="panel">
     <h2>Fonctionnalités</h2>
 <ul>
-<li *ngFor="let service of services">
-  {{ service }}
-</li>
+@for (service of services; track service) {
+  <li>{{ service }}</li>
+}
   
 </ul>    <form (ngSubmit)="addService()">
       <label for="service">Ajouter un service de démonstration</label>
