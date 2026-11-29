@@ -20,8 +20,9 @@ describe('AppComponent', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
 
-    expect(fixture.nativeElement.querySelector('h1').textContent)
-      .toContain('Atelier DevOps');
+    expect(
+      fixture.nativeElement.querySelector('h1').textContent
+    ).toContain('Atelier DevOps');
   });
 
   it('should add a new service without accepting an empty value', () => {
@@ -33,10 +34,5 @@ describe('AppComponent', () => {
 
     expect(component.services).toContain('Téléconsultation');
     expect(component.newService).toBe('');
-  });
-
-  // Intentional failure for CI demonstration
-  it('should fail intentionally for CI demonstration', () => {
-    expect(true).toBe(false);
   });
 });
