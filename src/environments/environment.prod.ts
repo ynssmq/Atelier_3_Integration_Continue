@@ -1,7 +1,8 @@
-// Valeurs publiques injectées au moment du build par GitHub Actions.
-// Ne jamais placer ici un mot de passe ou une clé privée serveur.
+
+const production: boolean = 'true';
+
 export const environment = {
-  production: true,
+  production,
   apiUrl: 'https://api.example.com',
   supabaseUrl: '',
   supabaseAnonKey: ''
