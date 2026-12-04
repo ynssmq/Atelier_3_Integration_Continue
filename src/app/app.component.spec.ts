@@ -35,4 +35,9 @@ describe('AppComponent', () => {
     expect(component.services).toContain('Téléconsultation');
     expect(component.newService).toBe('');
   });
+
+  // Intentional failure for branch protection demonstration
+  it('should fail to demonstrate branch protection', () => {
+    expect(true).toBe(false);
+  });
 });
